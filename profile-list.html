@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile List</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* ==== Reset ==== */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    /* ==== Profile List Page ==== */
+    body.profile-list-page {
+      min-height: 150vh;
+      width: 100vw;
+      background: url("images/white.jpeg") center/cover no-repeat;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      align-items: center;
+      font-family: "Yourmate", sans-serif;
+      color: white;
+      position: relative;
+    }
+
+    /* Dark overlay for readability */
+    body.profile-list-page::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.5);
+      z-index: 0;
+    }
+
+    header, main {
+      position: relative;
+      z-index: 1;
+    }
+
+    header h1 {
+      text-align: center;
+      margin-top: 40px;
+      font-size: 3rem;
+      text-shadow: 2px 2px 8px black;
+    }
+
+    main {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+      margin-top: 40px;
+    }
+
+    .profile-link {
+      font-size: 2rem;
+      color: white;
+      text-decoration: none;
+      padding: 15px 30px;
+      border: 2px solid white;
+      border-radius: 10px;
+      background: rgba(0,0,0,0.4);
+      transition: transform 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-link:hover {
+      transform: scale(1.05);
+      background: rgba(255,255,255,0.2);
+      box-shadow: 0 8px 20px rgba(16,2,97,0.5);
+    }
+  </style>
+</head>
+<body class="profile-list-page">
+  <header>
+    <h1>Profile List</h1>
+  </header>
+
+  <main>
+    <a href="profiles/uaine.html" class="profile-link">Uaine R. Tolero</a>
+    <a href="profiles/joanah.html" class="profile-link">Joanah Laman</a>
+    <a href="profiles/sette.html" class="profile-link">Sette Dagangon</a>
+    <a href="profiles/november.html" class="profile-link">November Vine L. Villamor</a>
+    <a href="profiles/phsyche.html" class="profile-link">Phsyche Celestial</a>
+    <a href="profiles/jeanelle.html" class="profile-link">Jeanelle Antonette C. Paris</a>
+    <a href="profiles/chelsea.html" class="profile-link">Chelsea Valentine F. Lambarte</a>
+    <a href="profiles/lance.html" class="profile-link">Lance F. Lopez</a>
+
+<script>
+  
+
+  
+</script>
+
+  </main>
+</body>
+</html>
+
+<!-- Footer portal button -->
+<footer>
+  <button onclick="goHome()" class="portal-button">Back to Home</button>
+</footer>
+
+<script>
+  function goHome() {
+    window.location.href = 'index.html';
+  }
+</script>
+
